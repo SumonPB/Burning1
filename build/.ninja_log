@@ -1,0 +1,8 @@
+# ninja log v7
+19	332	8062251525373793	CMakeFiles/Burning_Fractal.dir/palette.cpp.obj	ca4aa2c6eb2f8d
+8	547	8062251525258540	CMakeFiles/Burning_Fractal.dir/fractal_Burning.cpp.obj	902c276c2ecd2369
+15	564	8062251525328671	CMakeFiles/Burning_Fractal.dir/fractal_simd.cpp.obj	fcadfc3917877769
+12	567	8062251525298673	CMakeFiles/Burning_Fractal.dir/fractal_BurningOMP.cpp.obj	56d8fd3230f4dffd
+25	1520	8062251525433786	CMakeFiles/Burning_Fractal.dir/burning_gpu.cu.obj	7c6c2d446f073db
+4	1237	8062252433865561	CMakeFiles/Burning_Fractal.dir/main.cpp.obj	806845dad8034ee4
+1238	2263	8062252446206014	Burning_Fractal.exe	5e34e105c1c374bc
